@@ -1,0 +1,3 @@
+1. Start med at lave et nyt reposotory på GitHub.
+2. Setup i Xcode under Source Control - Branch - Configure.
+3. Add remote...  
